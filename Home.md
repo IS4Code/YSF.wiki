@@ -4,6 +4,7 @@ Welcome to the YSF wiki!
 Native List
 
 ``
+
 native frename(const oldname[], const newname[]);
 
 // Directory functions
@@ -202,4 +203,5 @@ forward OnPlayerEnterGangZone(playerid, zoneid);
 forward OnPlayerLeaveGangZone(playerid, zoneid);
 forward OnPlayerEnterPlayerGangZone(playerid, zoneid);
 forward OnPlayerLeavePlayerGangZone(playerid, zoneid);
+
 ``
