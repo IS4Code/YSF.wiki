@@ -1,5 +1,5 @@
 ### GetFilterScriptCount();
-Counts how much Filterscripts loaded.
+Counts how many Filterscripts loaded.
 
 Parameters:
 * This function hasn't any parameters.
