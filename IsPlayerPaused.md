@@ -1,6 +1,8 @@
 ### IsPlayerPaused(playerid);
 Detects Player paused or not.
 
+> This function is available since R8. Not works in earlier versions.
+
 **Parameters:**
 * playerid : Player ID To check pause status.
 
