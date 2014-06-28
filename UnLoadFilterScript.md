@@ -1,8 +1,12 @@
 ### UnLoadFilterScript(scriptname[]);
 Unloads a Filterscript.
 
-Parameters:
+**Parameters:**
 * scriptname : Filterscript name to unload.
+
+**Return Values:**
+* Returns 0 if server version unknown.
+* Returns 0 also if filterscript is unloaded successfully.
 
 
 **Example Usage :**
