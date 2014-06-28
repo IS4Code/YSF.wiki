@@ -23,7 +23,7 @@ CMD:ispaused(playerid, params[])
 	if(sscanf(params, "u", targetid)) return SendClientMessage(playerid, -1, "Syntax: /ispaused [Player ID/Player Name/Part of Player Name]");
 	if(!IsPlayerConnected(targetid) && targetid == INVALID_PLAYER_ID) return SendClientMessage(playerid, -1, "That player isn't connected!");
 
-	switch(IsPlayerPaused(targetid)
+	switch(IsPlayerPaused(targetid))
 	{
 		case 0: SendClientMessage(playerid, -1, "Not-PAUSED!");
 		case 1: SendClientMessage(playerid, -1, "PAUSED!");
