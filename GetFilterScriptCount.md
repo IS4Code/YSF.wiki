@@ -2,7 +2,7 @@
 Counts how much Filterscripts loaded.
 
 Parameters:
-* scriptname : Filterscript name to load.
+* This function hasn't any parameters.
 
 
 **Example Usage :**
