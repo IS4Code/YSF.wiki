@@ -1,8 +1,12 @@
 ### GetActiveTimers();
 Counts how many timers running.
 
-Parameters:
+**Parameters:**
 * This function hasn't any parameters.
+
+**Return Values:**
+* Returns 0 if server version unknown.
+* Returns server's active timers running.
 
 
 **Example Usage :**
