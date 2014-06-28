@@ -3,7 +3,7 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 **Latest release:** R8 (In Beta)
 
 ### YSF Callbacks:
-```PAWN
+```pawn
 forward OnPlayerEnterGangZone(playerid, zoneid);
 forward OnPlayerLeaveGangZone(playerid, zoneid);
 forward OnPlayerEnterPlayerGangZone(playerid, zoneid);
