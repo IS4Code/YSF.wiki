@@ -1,1 +1,1 @@
-YSF Wiki
+Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin for [San Andreas Multiplayer](sa-mp.com) mod.
