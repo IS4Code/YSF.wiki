@@ -1,7 +1,7 @@
 ### SetPlayerAdmin(playerid, bool:admin);
 Sets the player's RCON admin.
 
-```cpp
+```pawn
 // When you type /rconlogout, You will logout from RCON System.
 CMD:rconlogout(playerid, params[])
 {
