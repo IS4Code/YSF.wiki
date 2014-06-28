@@ -1,8 +1,12 @@
 ### LoadFilterScript(scriptname[]);
 Loads a Filterscript.
 
-Parameters:
+**Parameters:**
 * scriptname : Filterscript name to load.
+
+**Return Values:**
+* Returns 0 if server version unknown.
+* Returns 0 also if filterscript is loaded successfully.
 
 
 **Example Usage :**
