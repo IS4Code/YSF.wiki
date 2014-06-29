@@ -2,12 +2,9 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 
 **Latest release:** R8 (In Beta)
 
-### YSF Callbacks:
-```PAWN
-// Callbacks
-forward OnPlayerEnterGangZone(playerid, zoneid);
-forward OnPlayerLeaveGangZone(playerid, zoneid);
-forward OnPlayerEnterPlayerGangZone(playerid, zoneid); // R5
-forward OnPlayerLeavePlayerGangZone(playerid, zoneid); // R5
-forward OnPlayerPauseStateChange(playerid, afkstate); // R8
-```
+### YSF Functions:
+
+**Scoreboard related:**
+[TogglePlayerScoresPingsUpdate](https://github.com/kurta999/YSF/wiki/TogglePlayerScoresPingsUpdate)
+[TogglePlayerFakePing](https://github.com/kurta999/YSF/wiki/TogglePlayerFakePing)
+[SetPlayerFakePing](https://github.com/kurta999/YSF/wiki/SetPlayerFakePing)
