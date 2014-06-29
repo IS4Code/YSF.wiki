@@ -4,7 +4,3 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 
 ### YSF Functions:
 
-**Scoreboard related:**
-* [TogglePlayerScoresPingsUpdate](https://github.com/kurta999/YSF/wiki/TogglePlayerScoresPingsUpdate)
-* [TogglePlayerFakePing](https://github.com/kurta999/YSF/wiki/TogglePlayerFakePing)
-* [SetPlayerFakePing](https://github.com/kurta999/YSF/wiki/SetPlayerFakePing)
