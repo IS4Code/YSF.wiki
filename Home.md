@@ -4,3 +4,6 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 
 ### YSF Functions:
 
+**Nickname**
+* AllowNickNameCharacter
+* IsNickNameCharacterAllowed
