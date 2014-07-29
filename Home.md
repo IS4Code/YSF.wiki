@@ -101,7 +101,7 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 * GetObjectTarget(objectid, &Float:fX, &Float:fY, &Float:fZ);
 * GetObjectAttachedData(objectid, &attached_vehicleid, &attached_objectid);
 * GetObjectAttachedOffset(objectid, &Float:fX, &Float:fY, &Float:fZ, &Float:fRotX, &Float:fRotY, &Float:fRotZ);
-* IsObjectMaterialSlotUsed(objectid, materialindex); // Return values: 1 = material, 2 = material text
+* IsObjectMaterialSlotUsed(objectid, materialindex);
 * GetObjectMaterial(objectid, materialindex, &modelid, txdname[], txdnamelen = sizeof(txdname), texturename[], texturenamelen = sizeof(texturename), &materialcoor);
 * GetObjectMaterialText(objectid, materialindex, text[], textlen = sizeof(text), &materialsize, fontface[], fontfacelen = sizeof(fontface), &fontsize, &bold, &fontcolor, &backcolor, &textalignment);
 
@@ -113,7 +113,7 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 * Float:GetPlayerObjectTarget(playerid, objectid, &Float:fX, &Float:fY, &Float:fZ);
 * GetPlayerObjectAttachedData(playerid, objectid, &attached_vehicleid, &attached_objectid);
 * GetPlayerObjectAttachedOffset(playerid, objectid, &Float:fX, &Float:fY, &Float:fZ, &Float:fRotX, &Float:fRotY, &Float:fRotZ);
-* IsPlayerObjectMaterialSlotUsed(playerid, objectid, materialindex); // Return values: 1 = material, 2 = material text
+* IsPlayerObjectMaterialSlotUsed(playerid, objectid, materialindex);
 * GetPlayerObjectMaterial(playerid, objectid, materialindex, &modelid, txdname[], txdnamelen = sizeof(txdname), texturename[], texturenamelen = sizeof(texturename), &materialcolor);
 * GetPlayerObjectMaterialText(playerid, objectid, materialindex, text[], textlen = sizeof(text), &materialsize, fontface[], fontfacelen = sizeof(fontface), &fontsize, &bold, &fontcolor, &backcolor, &textalignment);
 
@@ -172,7 +172,7 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 * IsValidTextDraw(Text:textdrawid);
 * IsTextDrawVisibleForPlayer(playerid, Text:textdrawid);
 * TextDrawGetString(Text:textdrawid, text[], len = sizeof(text));
-* TextDrawSetPos(Text:textdrawid, Float:fX, Float:fY); // You can change textdraw pos with it, but you need to use TextDrawShowForPlayer() after that
+* TextDrawSetPos(Text:textdrawid, Float:fX, Float:fY);
 * TextDrawGetLetterSize(Text:textdrawid, &Float:fX, &Float:fY);
 * TextDrawGetFontSize(Text:textdrawid, &Float:fX, &Float:fY);
 * TextDrawGetPos(Text:textdrawid, &Float:fX, &Float:fY);
