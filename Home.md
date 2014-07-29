@@ -36,6 +36,12 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 * SetServerRule(name[], value[]);
 * ModifyFlag(name[], flags);
 
+**Flags**
+* CON_VARFLAG_DEBUG
+* CON_VARFLAG_READONLY
+* CON_VARFLAG_RULE
+* CON_VARFLAG_UNREMOVABLE
+
 **Nickname**
 * IsValidNickName(name[]);
 * AllowNickNameCharacter(character, bool:allow);
