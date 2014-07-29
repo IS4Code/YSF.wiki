@@ -48,12 +48,7 @@ Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin f
 
 **Timers**
 * GetActiveTimers();
-* IsTimerActive(timerid);
-* GetTimerFunctionName(timerid, funcname[], len = sizeof(funcname));
-* SetTimerInterval(timerid, time);
-* GetTimerInterval(timerid);
-* IsTimerRepeating(timerid);
-* GetTimerRemainingTime(timerid);
+* If you want more function, use timerfix https://github.com/udan11/samp-plugin-timerfix
 
 **Per player**
 * SetPlayerGravity(playerid, Float:gravity);
