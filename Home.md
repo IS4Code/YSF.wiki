@@ -1,6 +1,6 @@
 Welcome to the YSF Wiki. Documenting new functions and callbacks in YSF Plugin for [San Andreas Multiplayer](http://www.sa-mp.com) mod.
 
-**Latest release:** R8 (In Beta)
+The latest release of YSF is R10(kurta999)
 
 ### YSF Callbacks:
 
