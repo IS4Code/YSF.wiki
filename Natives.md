@@ -26,3 +26,16 @@
 * [UnLoadFilterScript](Natives-(Filterscript_functions)#UnLoadFilterScript)
 * [GetFilterScriptCount](Natives-(Filterscript_functions)#GetFilterScriptCount)
 * [GetFilterScriptName](Natives-(Filterscript_functions)#GetFilterScriptName)
+
+## [Server rule modifications](Natives-(Server_rule_modifications))
+
+* [AddServerRule](Natives-(Server_rule_modifications)#AddServerRule)
+* [SetServerRule](Natives-(Server_rule_modifications)#SetServerRule)
+* [IsValidServerRule](Natives-(Server_rule_modifications)#IsValidServerRule)
+* [SetServerRuleFlags](Natives-(Server_rule_modifications)#SetServerRuleFlags)
+* [GetServerRuleFlags](Natives-(Server_rule_modifications)#GetServerRuleFlags)
+
+## [Server settings](Natives-(Server_settings))
+
+* [GetServerSettings](Natives-(Server_settings)#GetServerSettings)
+* [GetNPCCommandLine](Natives-(Server_settings)#GetNPCCommandLine)
