@@ -1,5 +1,6 @@
 [Home](Home) ▸ **Enumerator**
 
+#### Server rule flags
 enum E_SERVER_RULE_FLAGS (<<= 1)
 {
 	CON_VARFLAG_DEBUG = 1,
@@ -8,6 +9,7 @@ enum E_SERVER_RULE_FLAGS (<<= 1)
 	CON_VARFLAG_UNREMOVABLE
 }
 
+#### SCM event types
 enum E_SCM_EVENT_TYPE
 {
     SCM_EVENT_PAINTJOB = 1,
