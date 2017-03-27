@@ -2,8 +2,7 @@
 * [Natives](Natives)
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
-* [Enumerator](Enumerator)
-* [Tags](Tags)
+* [Enumerators](Enumerator)
 
 More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=513499).
 
