@@ -3,6 +3,7 @@
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
 * [Enumerators](Enumerator)
+* [YSF.cfg](YSF_cfg)
 
 More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=513499).
 
