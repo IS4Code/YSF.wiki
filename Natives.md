@@ -39,3 +39,16 @@
 
 * [GetServerSettings](Natives-(Server_settings)#GetServerSettings)
 * [GetNPCCommandLine](Natives-(Server_settings)#GetNPCCommandLine)
+
+## [Player position sync bounds](Natives-(Player_position_sync_bounds))
+
+* [GetSyncBounds](Natives-(Player_position_sync_bounds)#GetSyncBounds)
+* [SetSyncBounds](Natives-(Player_position_sync_bounds)#SetSyncBounds)
+
+## [Modifying RCON commands](Natives-(Modifying_RCON_commands))
+
+* [GetRCONCommandName](Natives-(Modifying_RCON_commands)#GetRCONCommandName)
+* [ChangeRCONCommandName](Natives-(Modifying_RCON_commands)#ChangeRCONCommandName)
+
+## [Per AMX function calling](Natives-(Per_AMX_function))
+* [CallFunctionInScript](Natives-(Per_AMX_function)#CallFunctionInScript)
