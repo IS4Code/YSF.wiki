@@ -2,7 +2,7 @@
 
 ## [Execute](Natives-(Execute))
 
-* [Execute](Natives-(Execute)#Execute)
+* [execute](Natives-(Execute)#Execute)
 
 ## [File functions](Natives-(File_functions))
 
