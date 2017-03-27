@@ -4,4 +4,5 @@
   * [File functions](Natives-(File_functions))
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
-* [Enumerator](Enumerator)
+* [Enumerators](Enumerator)
+* [YSF.cfg](YSF_cfg)
