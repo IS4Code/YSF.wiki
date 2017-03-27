@@ -52,3 +52,20 @@
 
 ## [Per AMX function calling](Natives-(Per_AMX_function))
 * [CallFunctionInScript](Natives-(Per_AMX_function)#CallFunctionInScript)
+
+## [Broadcasting console messages](Natives-(Broadcasting_console_messages))
+* [EnableConsoleMSGsForPlayer](Natives-(Broadcasting_console_messages)#EnableConsoleMSGsForPlayer)
+* [DisableConsoleMSGsForPlayer](Natives-(Broadcasting_console_messages)#DisableConsoleMSGsForPlayer)
+* [HasPlayerConsoleMessages](Natives-(Broadcasting_console_messages)#HasPlayerConsoleMessages)
+
+## [YSF Settings](Natives-(YSF_settings))
+* [YSF_SetTickRate](Natives-(YSF_settings)#YSF_SetTickRate)
+* [YSF_GetTickRate](Natives-(YSF_settings)#YSF_GetTickRate)
+* [YSF_EnableNightVisionFix](Natives-(YSF_settings)#YSF_EnableNightVisionFix)
+* [YSF_IsNightVisionFixEnabled](Natives-(YSF_settings)#YSF_IsNightVisionFixEnabled)
+* [YSF_ToggleOnServerMessage](Natives-(YSF_settings)#YSF_ToggleOnServerMessage)
+* [YSF_IsOnServerMessageEnabled](Natives-(YSF_settings)#YSF_IsOnServerMessageEnabled)
+* [YSF_SetExtendedNetStatsEnabled](Natives-(YSF_settings)#YSF_SetExtendedNetStatsEnabled)
+* [YSF_IsExtendedNetStatsEnabled](Natives-(YSF_settings)#YSF_IsExtendedNetStatsEnabled)
+* [YSF_SetAFKAccuracy](Natives-(YSF_settings)#YSF_SetAFKAccuracy)
+* [YSF_GetAFKAccuracy](Natives-(YSF_settings)#YSF_GetAFKAccuracy)
