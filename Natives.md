@@ -69,3 +69,5 @@
 * [YSF_IsExtendedNetStatsEnabled](Natives-(YSF_settings)#YSF_IsExtendedNetStatsEnabled)
 * [YSF_SetAFKAccuracy](Natives-(YSF_settings)#YSF_SetAFKAccuracy)
 * [YSF_GetAFKAccuracy](Natives-(YSF_settings)#YSF_GetAFKAccuracy)
+* [SetRecordingDirectory](Natives-(YSF_settings)#SetRecordingDirectory)
+* [GetRecordingDirectory](Natives-(YSF_settings)#GetRecordingDirectory)
