@@ -71,3 +71,8 @@
 * [YSF_GetAFKAccuracy](Natives-(YSF_settings)#YSF_GetAFKAccuracy)
 * [SetRecordingDirectory](Natives-(YSF_settings)#SetRecordingDirectory)
 * [GetRecordingDirectory](Natives-(YSF_settings)#GetRecordingDirectory)
+
+## [Nickname](Natives-(Nickname))
+* [IsValidNickName](Natives-(Nickname)#IsValidNickName)
+* [AllowNickNameCharacter](Natives-(Nickname)#AllowNickNameCharacter)
+* [IsNickNameCharacterAllowed](Natives-(Nickname)#IsNickNameCharacterAllowed)
