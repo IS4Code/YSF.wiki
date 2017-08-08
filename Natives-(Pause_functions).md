@@ -1,0 +1,1 @@
+Returns the time in milliseconds, if the player is paused.
