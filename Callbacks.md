@@ -4,7 +4,6 @@
 * **OnPlayerLeaveGangZone**`(playerid, zoneid)`
 * **OnPlayerEnterPlayerGangZone**`(playerid, zoneid)`
 * **OnPlayerLeavePlayerGangZone**`(playerid, zoneid)`
-* **OnPlayerPickUpPlayerPickup**`(playerid, pickupid)`
 * **OnPlayerPauseStateChange**`(playerid, pausestate)`
 * **OnPlayerStatsAndWeaponsUpdate**`(playerid)`
 * **OnRemoteRCONPacket**`(const ipaddr[], port, const password[], success, const command[])`
