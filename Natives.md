@@ -186,9 +186,6 @@
 * [GetPlayerAttachedObject](Natives-(Special_attached_objects)#GetPlayerAttachedObject)
 * [AttachPlayerObjectToObject](Natives-(Special_attached_objects)#AttachPlayerObjectToObject)
 
-## [Per-player attached objects](Natives-(Per_Player_Attached_Objects))
-* [TODO](Natives-(Per_Player_Attached_Objects)#TODO)
-
 ## [RakNet ban functions](Natives-(RakNet_ban_functions))
 * [ClearBanList](Natives-(RakNet_ban_functions)#ClearBanList)
 * [IsBanned](Natives-(RakNet_ban_functions)#IsBanned)
