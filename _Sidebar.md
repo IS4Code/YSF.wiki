@@ -21,7 +21,7 @@
   * [Pause functions](Natives#pause-functions)
   * [Objects get - global](Natives#objects-get---global)
   * [Objects get - player](Natives#objects-get---player)
-  * [Special for attached objects](Natives#special-attached-objects)
+  * [Special for attached objects](Natives#special-for-attached-objects)
   * [RakNet ban functions](Natives#raknet-ban-functions)
   * [RakNet](Natives#raknet)
   * [Exclusive RPC broadcast](Natives#exclusive-rpc-broadcast)
