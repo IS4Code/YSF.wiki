@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Natives](Natives)
-  * [Execute](Natives-(Execute))
+  * [Execute](Natives#Execute)
   * [File functions](Natives-(File_functions))
   * [Directory functions](Natives-(Directory_functions))
   * [Max player/npc change at runtime](Natives-(max_player_npc))
