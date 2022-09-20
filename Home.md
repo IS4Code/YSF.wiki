@@ -5,7 +5,7 @@
 * [Enumerators](Enumerator)
 * [YSF.cfg](YSF_cfg)
 
-More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=513499).
+More information can be found in the [SA-MP forum thread](https://sampforum.blast.hk/showthread.php?tid=513499).
 
 ## Instructions
 * Create a directory called `plugins` inside of the server directory if one does not already exist.
